@@ -4,4 +4,4 @@ See [issue #406](https://github.com/rivo/tview/issues/406) and [issue #281](http
 
 ## Can I use the default colors of a terminal?
 
-This is currently not possible. See [`tcell` issue 292](https://github.com/gdamore/tcell/issues/292) for more information.
+This is currently not possible. See [`tcell` issue 292](https://github.com/gdamore/tcell/issues/292) for more information. Some more discussion [here](https://github.com/rivo/tview/issues/859).
